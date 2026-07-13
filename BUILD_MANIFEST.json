@@ -1,0 +1,33 @@
+{
+  "project": "VER436SIA",
+  "build": "github-test-1.0.0",
+  "claims": {
+    "runnable_fastapi": true,
+    "local_ux": true,
+    "tests": true,
+    "real_government_ingestion": false,
+    "rag": false,
+    "persistent_graph": false,
+    "forecast": false
+  },
+  "files": [
+    ".github/workflows/tests.yml",
+    ".gitignore",
+    "FACTORY_AUDIT.md",
+    "README.md",
+    "app/__init__.py",
+    "app/ingestion_engine.py",
+    "app/main.py",
+    "app/models.py",
+    "app/orchestrator.py",
+    "app/reality_layer.py",
+    "app/rules.py",
+    "constraints.txt",
+    "requirements.txt",
+    "scripts/bootstrap_env.bat",
+    "scripts/run_dev.bat",
+    "scripts/test.bat",
+    "tests/test_api.py",
+    "ui/index.html"
+  ]
+}
